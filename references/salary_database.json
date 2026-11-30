@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.34",
-    "updated_at": "2026-11-29T16:01:13.745469+00:00",
+    "version": "2.3.35",
+    "updated_at": "2026-11-30T16:01:28.806774+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5389,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-11-30T07:07:27.954833+00:00",
-    "refresh_count": 177,
+    "last_refreshed_at": "2026-11-30T16:07:45.439457+00:00",
+    "refresh_count": 178,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -65549,6 +65549,48 @@
       "data_source": "https://www.runoob.com/w3cnote/progammer-sale.html",
       "source_url": "https://www.runoob.com/w3cnote/progammer-sale.html",
       "scraped_at": "2026-11-29T16:01:09.395781+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "杭州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "前端开发工程师",
+      "level": "mid",
+      "salary_min": 2000,
+      "salary_max": 3000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "source_url": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "scraped_at": "2026-11-30T16:01:07.422555+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "杭州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "算法工程师",
+      "level": "mid",
+      "salary_min": 12000,
+      "salary_max": 16000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "source_url": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "scraped_at": "2026-11-30T16:01:19.945795+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "杭州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "产品经理",
+      "level": "mid",
+      "salary_min": 20000,
+      "salary_max": 25000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "source_url": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "scraped_at": "2026-11-30T16:01:27.723228+00:00"
     }
   ],
   "source_catalog": [
