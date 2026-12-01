@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.36",
-    "updated_at": "2026-11-30T16:01:28.806774+00:00",
+    "version": "2.3.37",
+    "updated_at": "2026-12-01T16:01:29.940831+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5389,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-11-30T21:32:21.373690+00:00",
-    "refresh_count": 181,
+    "last_refreshed_at": "2026-12-01T16:17:51.187933+00:00",
+    "refresh_count": 182,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -65591,6 +65591,76 @@
       "data_source": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
       "source_url": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
       "scraped_at": "2026-11-30T16:01:27.723228+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "杭州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "UI设计师",
+      "level": "mid",
+      "salary_min": 12000,
+      "salary_max": 16000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "source_url": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "scraped_at": "2026-12-01T16:00:31.072271+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "杭州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "运营专员",
+      "level": "mid",
+      "salary_min": 12000,
+      "salary_max": 16000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "source_url": "https://www.163.com/dy/article/JEMNSOQG05569KAE.html",
+      "scraped_at": "2026-12-01T16:00:35.077633+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "成都",
+      "industry": "互联网/IT",
+      "occupation": "运营专员",
+      "level": "mid",
+      "salary_min": 8000,
+      "salary_max": 15000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://gitcode.csdn.net/69d6655954b52172bc67cd09.html",
+      "source_url": "https://gitcode.csdn.net/69d6655954b52172bc67cd09.html",
+      "scraped_at": "2026-12-01T16:01:18.856230+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "成都",
+      "industry": "互联网/IT",
+      "occupation": "市场专员",
+      "level": "mid",
+      "salary_min": 25000,
+      "salary_max": 55000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://blog.csdn.net/xo3ylAF9kGs/article/details/143278507",
+      "source_url": "https://blog.csdn.net/xo3ylAF9kGs/article/details/143278507",
+      "scraped_at": "2026-12-01T16:01:24.349115+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "成都",
+      "industry": "互联网/IT",
+      "occupation": "销售代表",
+      "level": "mid",
+      "salary_min": 24000,
+      "salary_max": 52000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://blog.csdn.net/xo3ylAF9kGs/article/details/143278507",
+      "source_url": "https://blog.csdn.net/xo3ylAF9kGs/article/details/143278507",
+      "scraped_at": "2026-12-01T16:01:28.855689+00:00"
     }
   ],
   "source_catalog": [
