@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.38",
-    "updated_at": "2026-12-02T16:01:17.951136+00:00",
+    "version": "2.3.39",
+    "updated_at": "2026-12-03T16:01:23.870981+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5389,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-02T16:17:18.147053+00:00",
-    "refresh_count": 183,
+    "last_refreshed_at": "2026-12-03T16:19:08.894990+00:00",
+    "refresh_count": 184,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -65661,6 +65661,34 @@
       "data_source": "https://blog.csdn.net/xo3ylAF9kGs/article/details/143278507",
       "source_url": "https://blog.csdn.net/xo3ylAF9kGs/article/details/143278507",
       "scraped_at": "2026-12-01T16:01:28.855689+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "成都",
+      "industry": "医疗/健康",
+      "occupation": "HR专员",
+      "level": "mid",
+      "salary_min": 8000,
+      "salary_max": 20000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.qhcom.com/zyjn/13227.html",
+      "source_url": "https://www.qhcom.com/zyjn/13227.html",
+      "scraped_at": "2026-12-03T16:00:56.736993+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "成都",
+      "industry": "教育培训",
+      "occupation": "UI设计师",
+      "level": "mid",
+      "salary_min": 15000,
+      "salary_max": 25000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.sohu.com/a/901700367_693376",
+      "source_url": "https://www.sohu.com/a/901700367_693376",
+      "scraped_at": "2026-12-03T16:01:22.790407+00:00"
     }
   ],
   "source_catalog": [
