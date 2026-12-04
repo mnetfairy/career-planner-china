@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.39",
-    "updated_at": "2026-12-03T16:01:23.870981+00:00",
+    "version": "2.3.40",
+    "updated_at": "2026-12-04T16:01:29.916218+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5389,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-03T16:19:08.894990+00:00",
-    "refresh_count": 184,
+    "last_refreshed_at": "2026-12-04T16:16:37.145904+00:00",
+    "refresh_count": 185,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -65689,6 +65689,34 @@
       "data_source": "https://www.sohu.com/a/901700367_693376",
       "source_url": "https://www.sohu.com/a/901700367_693376",
       "scraped_at": "2026-12-03T16:01:22.790407+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "成都",
+      "industry": "教育培训",
+      "occupation": "运营专员",
+      "level": "mid",
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.wondercv.com/xiaozhao/xintian-huakai-early-2026-10-cities-12277-36c8bb",
+      "source_url": "https://www.wondercv.com/xiaozhao/xintian-huakai-early-2026-10-cities-12277-36c8bb",
+      "scraped_at": "2026-12-04T16:00:29.120438+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "成都",
+      "industry": "教育培训",
+      "occupation": "市场专员",
+      "level": "mid",
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.wondercv.com/xiaozhao/xintian-huakai-early-2026-10-cities-12277-36c8bb",
+      "source_url": "https://www.wondercv.com/xiaozhao/xintian-huakai-early-2026-10-cities-12277-36c8bb",
+      "scraped_at": "2026-12-04T16:00:33.244917+00:00"
     }
   ],
   "source_catalog": [
