@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.45",
-    "updated_at": "2026-12-07T20:41:17.269745+00:00",
+    "version": "2.3.46",
+    "updated_at": "2026-12-08T20:01:28.790184+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5389,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-07T20:54:00.545801+00:00",
-    "refresh_count": 190,
+    "last_refreshed_at": "2026-12-08T20:04:21.602575+00:00",
+    "refresh_count": 191,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -65773,6 +65773,20 @@
       "data_source": "https://www.scit.cn/job/newslistli321_3465.htm",
       "source_url": "https://www.scit.cn/job/newslistli321_3465.htm",
       "scraped_at": "2026-12-06T16:00:56.038831+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "武汉",
+      "industry": "金融/银行/保险",
+      "occupation": "销售代表",
+      "level": "mid",
+      "salary_min": 4000,
+      "salary_max": 6000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://m.zhipin.com/zhaopin/3c7a9c29baa49cec1XZ60tu7GA~~",
+      "source_url": "https://m.zhipin.com/zhaopin/3c7a9c29baa49cec1XZ60tu7GA~~",
+      "scraped_at": "2026-12-08T20:01:05.717469+00:00"
     }
   ],
   "source_catalog": [
