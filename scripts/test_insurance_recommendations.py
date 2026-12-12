@@ -18,6 +18,8 @@ import json
 import os
 import sys
 
+import pytest
+
 THIS_DIR = os.path.dirname(os.path.abspath(__file__))
 SKILL_DIR = os.path.dirname(THIS_DIR)
 JSON_PATH = os.path.join(SKILL_DIR, "references", "insurance_broker_companies.json")
@@ -33,6 +35,11 @@ def load_companies():
         sys.exit(2)
     with open(JSON_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
+
+
+@pytest.fixture
+def data():
+    return load_companies()
 
 
 def test_priority_must_be_verified(data):

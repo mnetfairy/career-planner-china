@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3.50",
-    "updated_at": "2026-12-11T16:01:34.466331+00:00",
+    "version": "2.3.51",
+    "updated_at": "2026-12-12T03:52:01.578930+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
-    "total_records": 5389,
+    "total_records": 5437,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
     "last_scrape": "2026-05-04",
     "sources": [
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-11T16:16:44.702551+00:00",
-    "refresh_count": 195,
+    "last_refreshed_at": "2026-12-12T03:54:52.773995+00:00",
+    "refresh_count": 196,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -3267,11 +3267,16 @@
       "industry": "金融/银行/保险",
       "occupation": "后端开发工程师",
       "level": "mid",
-      "salary_min": 17820,
-      "salary_max": 31944,
+      "salary_min": 19000,
+      "salary_max": 24000,
       "salary_unit": "月薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "",
+      "data_source": "https://www.wondercv.com/xiaozhao/finebi-global-campus-2027-fall-13790-97e13d",
+      "source_url": "https://www.wondercv.com/xiaozhao/finebi-global-campus-2027-fall-13790-97e13d",
+      "scraped_at": "2026-12-12T03:51:57.325039+00:00",
+      "salary_refreshed_at": "2026-12-12T03:52:01.571617+00:00"
     },
     {
       "city_tier": "tier2",
@@ -65857,6 +65862,34 @@
       "data_source": "https://m.jobui.com/company/23525602/salary/j/dichanxiaoshoujingli",
       "source_url": "https://m.jobui.com/company/23525602/salary/j/dichanxiaoshoujingli",
       "scraped_at": "2026-12-10T16:00:57.342712+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "南京",
+      "industry": "互联网/IT",
+      "occupation": "运营专员",
+      "level": "mid",
+      "salary_min": 10000,
+      "salary_max": 25000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://gitcode.csdn.net/69d6655954b52172bc67cd09.html",
+      "source_url": "https://gitcode.csdn.net/69d6655954b52172bc67cd09.html",
+      "scraped_at": "2026-12-12T03:51:43.962847+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "南京",
+      "industry": "互联网/IT",
+      "occupation": "HR专员",
+      "level": "mid",
+      "salary_min": 17000,
+      "salary_max": 27000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://javabetter.cn/cityselect/nanjing.html",
+      "source_url": "https://javabetter.cn/cityselect/nanjing.html",
+      "scraped_at": "2026-12-12T03:51:51.731448+00:00"
     }
   ],
   "source_catalog": [
