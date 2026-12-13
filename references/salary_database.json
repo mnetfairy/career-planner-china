@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3.52",
-    "updated_at": "2026-12-13T01:35:30.669953+00:00",
+    "version": "2.3.53",
+    "updated_at": "2026-12-13T16:01:16.153704+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
-    "total_records": 5439,
+    "total_records": 5440,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
     "last_scrape": "2026-05-04",
     "sources": [
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-13T01:47:55.348286+00:00",
-    "refresh_count": 197,
+    "last_refreshed_at": "2026-12-13T16:13:40.124035+00:00",
+    "refresh_count": 198,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -3416,11 +3416,16 @@
       "industry": "制造业/供应链",
       "occupation": "后端开发工程师",
       "level": "mid",
-      "salary_min": 12960,
-      "salary_max": 23232,
+      "salary_min": 19000,
+      "salary_max": 24000,
       "salary_unit": "月薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "",
+      "data_source": "https://www.wondercv.com/xiaozhao/finebi-global-campus-2027-fall-13790-97e13d",
+      "source_url": "https://www.wondercv.com/xiaozhao/finebi-global-campus-2027-fall-13790-97e13d",
+      "scraped_at": "2026-12-13T16:00:38.289806+00:00",
+      "salary_refreshed_at": "2026-12-13T16:01:16.146764+00:00"
     },
     {
       "city_tier": "tier2",
@@ -65933,6 +65938,20 @@
       "data_source": "https://jishuzhan.net/article/2044787661555171329",
       "source_url": "https://jishuzhan.net/article/2044787661555171329",
       "scraped_at": "2026-12-13T01:35:07.079427+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "南京",
+      "industry": "房地产/建筑",
+      "occupation": "前端开发工程师",
+      "level": "mid",
+      "salary_min": 2000,
+      "salary_max": 3000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "source_url": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "scraped_at": "2026-12-13T16:01:07.456895+00:00"
     }
   ],
   "source_catalog": [
