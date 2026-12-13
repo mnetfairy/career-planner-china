@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3.51",
-    "updated_at": "2026-12-12T03:52:01.578930+00:00",
+    "version": "2.3.52",
+    "updated_at": "2026-12-13T01:35:30.669953+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
-    "total_records": 5437,
+    "total_records": 5439,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
     "last_scrape": "2026-05-04",
     "sources": [
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-12T03:54:52.773995+00:00",
-    "refresh_count": 196,
+    "last_refreshed_at": "2026-12-13T01:47:55.348286+00:00",
+    "refresh_count": 197,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -8772,11 +8772,16 @@
       "industry": "医疗/健康",
       "occupation": "前端开发工程师",
       "level": "mid",
-      "salary_min": 13338,
-      "salary_max": 25080,
+      "salary_min": 2000,
+      "salary_max": 3000,
       "salary_unit": "月薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "",
+      "data_source": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "source_url": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "scraped_at": "2026-12-12T17:28:25.077790+00:00",
+      "salary_refreshed_at": "2026-12-12T17:28:42.573885+00:00"
     },
     {
       "city_tier": "tier2",
@@ -8820,11 +8825,16 @@
       "industry": "教育培训",
       "occupation": "前端开发工程师",
       "level": "mid",
-      "salary_min": 10530,
-      "salary_max": 19800,
+      "salary_min": 2000,
+      "salary_max": 3000,
       "salary_unit": "月薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "",
+      "data_source": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "source_url": "https://www.runoob.com/w3cnote/progammer-sale.html",
+      "scraped_at": "2026-12-13T01:35:02.296164+00:00",
+      "salary_refreshed_at": "2026-12-13T01:35:30.661761+00:00"
     },
     {
       "city_tier": "tier2",
@@ -14167,11 +14177,16 @@
       "industry": "金融/银行/保险",
       "occupation": "算法工程师",
       "level": "mid",
-      "salary_min": 21384,
-      "salary_max": 40656,
+      "salary_min": 35000,
+      "salary_max": 50000,
       "salary_unit": "月薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "",
+      "data_source": "https://cj.sina.com.cn/articles/view/7879848900/1d5acf3c401902v156?froms=ggmp",
+      "source_url": "https://cj.sina.com.cn/articles/view/7879848900/1d5acf3c401902v156?froms=ggmp",
+      "scraped_at": "2026-12-12T17:28:00.679105+00:00",
+      "salary_refreshed_at": "2026-12-12T17:28:42.573885+00:00"
     },
     {
       "city_tier": "tier2",
@@ -65890,6 +65905,34 @@
       "data_source": "https://javabetter.cn/cityselect/nanjing.html",
       "source_url": "https://javabetter.cn/cityselect/nanjing.html",
       "scraped_at": "2026-12-12T03:51:51.731448+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "南京",
+      "industry": "金融/银行/保险",
+      "occupation": "市场专员",
+      "level": "mid",
+      "salary_min": 6000,
+      "salary_max": 10000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.forestown.com.cn/news_Detail/1564.html",
+      "source_url": "https://www.forestown.com.cn/news_Detail/1564.html",
+      "scraped_at": "2026-12-12T17:28:14.368355+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "南京",
+      "industry": "教育培训",
+      "occupation": "全栈开发工程师",
+      "level": "mid",
+      "salary_min": 20000,
+      "salary_max": 30000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://jishuzhan.net/article/2044787661555171329",
+      "source_url": "https://jishuzhan.net/article/2044787661555171329",
+      "scraped_at": "2026-12-13T01:35:07.079427+00:00"
     }
   ],
   "source_catalog": [
