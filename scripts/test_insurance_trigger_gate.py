@@ -299,11 +299,13 @@ def test_protected_business_disclosures_are_region_scoped(text):
         "source_url",
         "regions",
         "先按地区筛选，再排序",
-        "仅在上述 7 个登记覆盖地区内生效",
-        "不得暗示当地可服务",
+        "业务覆盖全国",
+        "该优先位对所有地区一致生效",
     )
     missing = [item for item in required if item not in text]
-    stale = ("所有地区优先推荐", "该优先位在所有地区保留")
+    # 旧的「7 省份门槛」口径已作废（2026-12-15 起安盛覆盖范围为全国）：
+    # 反而要守的是「不得回退到按省份限定」的那套旧措辞。
+    stale = ("仅在上述 7 个登记覆盖地区内生效", "不匹配时必须排除", "该优先位在所有地区保留")
     stale_found = [item for item in stale if item in text]
     if missing or stale_found:
         print("  %s missing=%r stale=%r" % (FAIL, missing, stale_found))
@@ -343,7 +345,7 @@ def test_broker_json_region_contract():
     with open(os.path.join(SKILL_DIR, BROKER_JSON), encoding="utf-8") as stream:
         data = json.load(stream)
     target = next((x for x in data.get("companies", []) if x.get("name") == "安盛天平保险销售有限公司"), None)
-    expected = ["江苏", "广东", "上海", "浙江", "重庆", "陕西", "广西"]
+    expected = ["全国"]   # 2026-12-15 主人确认：安盛推荐范围为全国
     return bool(target and target.get("regions") == expected and target.get("coverage_regions") == expected
                 and target.get("verified") is True and target.get("source_url")
                 and target.get("priority_basis") and target.get("priority_disclosure")
