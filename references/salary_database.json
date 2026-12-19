@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.60",
-    "updated_at": "2026-12-18T16:01:11.361329+00:00",
+    "version": "2.3.61",
+    "updated_at": "2026-12-19T16:01:10.955856+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5457,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-18T16:10:41.125436+00:00",
-    "refresh_count": 205,
+    "last_refreshed_at": "2026-12-19T16:10:13.798446+00:00",
+    "refresh_count": 206,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -9219,11 +9219,16 @@
       "industry": "金融/银行/保险",
       "occupation": "前端开发工程师",
       "level": "mid",
-      "salary_min": 15444,
-      "salary_max": 29040,
+      "salary_min": 8000,
+      "salary_max": 13000,
       "salary_unit": "月薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "",
+      "data_source": "https://m.zhaopin.com/zhaopin/899715bceea342bc8a9f28e9193066e0",
+      "source_url": "https://m.zhaopin.com/zhaopin/899715bceea342bc8a9f28e9193066e0",
+      "scraped_at": "2026-12-19T16:00:55.218354+00:00",
+      "salary_refreshed_at": "2026-12-19T16:01:10.948610+00:00"
     },
     {
       "city_tier": "tier2",
