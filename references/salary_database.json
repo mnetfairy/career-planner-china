@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3.65",
-    "updated_at": "2026-12-21T16:01:07.554943+00:00",
+    "version": "2.3.66",
+    "updated_at": "2026-12-22T05:36:33.014697+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
-    "total_records": 5458,
+    "total_records": 5461,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
     "last_scrape": "2026-05-04",
     "sources": [
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-21T16:09:44.094095+00:00",
-    "refresh_count": 210,
+    "last_refreshed_at": "2026-12-22T05:39:58.543221+00:00",
+    "refresh_count": 211,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -66209,6 +66209,48 @@
       "data_source": "http://www.szrc.cn/staticweb/2025veteran/index.html",
       "source_url": "http://www.szrc.cn/staticweb/2025veteran/index.html",
       "scraped_at": "2026-12-20T02:00:39.752092+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "苏州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "运营专员",
+      "level": "mid",
+      "salary_min": 10000,
+      "salary_max": 20000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://m.jobui.com/company/18928701/salary/edu1",
+      "source_url": "https://m.jobui.com/company/18928701/salary/edu1",
+      "scraped_at": "2026-12-22T05:36:12.490396+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "苏州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "市场专员",
+      "level": "mid",
+      "salary_min": 10000,
+      "salary_max": 20000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://m.jobui.com/company/18928701/salary/edu1",
+      "source_url": "https://m.jobui.com/company/18928701/salary/edu1",
+      "scraped_at": "2026-12-22T05:36:14.870237+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "苏州",
+      "industry": "文化传媒/娱乐",
+      "occupation": "销售代表",
+      "level": "mid",
+      "salary_min": 10000,
+      "salary_max": 20000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://m.jobui.com/company/18928701/salary/edu1",
+      "source_url": "https://m.jobui.com/company/18928701/salary/edu1",
+      "scraped_at": "2026-12-22T05:36:17.335815+00:00"
     }
   ],
   "source_catalog": [
