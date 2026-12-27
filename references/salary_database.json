@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3.76",
-    "updated_at": "2026-12-26T16:01:19.763803+00:00",
+    "version": "2.3.77",
+    "updated_at": "2026-12-27T16:01:20.143032+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
-    "total_records": 5468,
+    "total_records": 5470,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
     "last_scrape": "2026-05-04",
     "sources": [
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-26T16:36:39.281012+00:00",
-    "refresh_count": 221,
+    "last_refreshed_at": "2026-12-27T16:05:13.740184+00:00",
+    "refresh_count": 222,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -66349,6 +66349,34 @@
       "data_source": "https://www.wondercv.com/xiaozhao/xintian-huakai-early-2026-10-cities-12277-36c8bb",
       "source_url": "https://www.wondercv.com/xiaozhao/xintian-huakai-early-2026-10-cities-12277-36c8bb",
       "scraped_at": "2026-12-26T02:00:53.130386+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "重庆",
+      "industry": "文化传媒/娱乐",
+      "occupation": "产品经理",
+      "level": "mid",
+      "salary_min": 5000,
+      "salary_max": 7000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://ent.sina.cn/2026-08-13/detail-inincxkt3482535.d.html?vt=4",
+      "source_url": "https://ent.sina.cn/2026-08-13/detail-inincxkt3482535.d.html?vt=4",
+      "scraped_at": "2026-12-27T16:00:45.228813+00:00"
+    },
+    {
+      "city_tier": "tier2",
+      "city": "重庆",
+      "industry": "文化传媒/娱乐",
+      "occupation": "HR专员",
+      "level": "mid",
+      "salary_min": 7000,
+      "salary_max": 9000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.yingjiesheng.com/job-008-078-525.html",
+      "source_url": "https://www.yingjiesheng.com/job-008-078-525.html",
+      "scraped_at": "2026-12-27T16:00:57.264955+00:00"
     }
   ],
   "source_catalog": [
