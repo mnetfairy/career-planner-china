@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.77",
-    "updated_at": "2026-12-27T16:01:20.143032+00:00",
+    "version": "2.3.78",
+    "updated_at": "2026-12-28T02:01:37.274655+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5470,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-27T16:05:13.740184+00:00",
-    "refresh_count": 222,
+    "last_refreshed_at": "2026-12-28T02:05:10.175656+00:00",
+    "refresh_count": 223,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -16549,11 +16549,16 @@
       "industry": "金融/银行/保险",
       "occupation": "产品经理",
       "level": "mid",
-      "salary_min": 22176,
-      "salary_max": 42592,
+      "salary_min": 50000,
+      "salary_max": 70000,
       "salary_unit": "月薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "",
+      "data_source": "https://www.linkedin.com/posts/reader-lee-70446523_%E9%87%91%E8%9E%8D%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86-%E6%9C%88%E8%96%AA50-70k15%E4%B8%AA%E6%9C%88-1%E4%B8%BA%E4%B8%8D%E5%90%8C%E5%AE%A2%E7%BE%A4%E8%AE%BE%E8%AE%A1%E5%A4%9A%E7%A7%8D%E9%87%91%E8%9E%8D%E4%BA%A7%E5%93%81%E6%8F%90%E5%8D%87%E7%94%A8%E6%88%B7%E6%95%B4%E4%BD%93-activity-6990210371475169280-g-rh",
+      "source_url": "https://www.linkedin.com/posts/reader-lee-70446523_%E9%87%91%E8%9E%8D%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86-%E6%9C%88%E8%96%AA50-70k15%E4%B8%AA%E6%9C%88-1%E4%B8%BA%E4%B8%8D%E5%90%8C%E5%AE%A2%E7%BE%A4%E8%AE%BE%E8%AE%A1%E5%A4%9A%E7%A7%8D%E9%87%91%E8%9E%8D%E4%BA%A7%E5%93%81%E6%8F%90%E5%8D%87%E7%94%A8%E6%88%B7%E6%95%B4%E4%BD%93-activity-6990210371475169280-g-rh",
+      "scraped_at": "2026-12-28T02:01:19.228604+00:00",
+      "salary_refreshed_at": "2026-12-28T02:01:37.267927+00:00"
     },
     {
       "city_tier": "tier1",
