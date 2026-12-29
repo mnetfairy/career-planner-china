@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3.80",
-    "updated_at": "2026-12-28T16:01:19.064775+00:00",
+    "version": "2.3.81",
+    "updated_at": "2026-12-29T02:01:21.806752+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
-    "total_records": 5470,
+    "total_records": 5473,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
     "last_scrape": "2026-05-04",
     "sources": [
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-28T16:05:04.436694+00:00",
-    "refresh_count": 224,
+    "last_refreshed_at": "2026-12-29T02:05:02.436180+00:00",
+    "refresh_count": 225,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -66391,6 +66391,48 @@
       "data_source": "https://www.yingjiesheng.com/job-008-078-525.html",
       "source_url": "https://www.yingjiesheng.com/job-008-078-525.html",
       "scraped_at": "2026-12-27T16:00:57.264955+00:00"
+    },
+    {
+      "city_tier": "tier1",
+      "city": "北京",
+      "industry": "教育培训",
+      "occupation": "销售代表",
+      "level": "mid",
+      "salary_min": 10000,
+      "salary_max": 14000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://m.zhipin.com/zhaopin/300f30fffb7af2291XN-3di8GA~~",
+      "source_url": "https://m.zhipin.com/zhaopin/300f30fffb7af2291XN-3di8GA~~",
+      "scraped_at": "2026-12-29T02:00:53.675780+00:00"
+    },
+    {
+      "city_tier": "tier1",
+      "city": "北京",
+      "industry": "制造业/供应链",
+      "occupation": "市场专员",
+      "level": "mid",
+      "salary_min": 6000,
+      "salary_max": 10000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://cet4-6.xdf.cn/202603/15123865.html",
+      "source_url": "https://cet4-6.xdf.cn/202603/15123865.html",
+      "scraped_at": "2026-12-29T02:01:18.223578+00:00"
+    },
+    {
+      "city_tier": "tier1",
+      "city": "北京",
+      "industry": "制造业/供应链",
+      "occupation": "销售代表",
+      "level": "mid",
+      "salary_min": 6000,
+      "salary_max": 10000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://cet4-6.xdf.cn/202603/15123865.html",
+      "source_url": "https://cet4-6.xdf.cn/202603/15123865.html",
+      "scraped_at": "2026-12-29T02:01:20.686569+00:00"
     }
   ],
   "source_catalog": [
