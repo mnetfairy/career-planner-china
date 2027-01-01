@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2.3.90",
-    "updated_at": "2026-12-31T16:01:16.608521+00:00",
+    "version": "2.3.91",
+    "updated_at": "2027-01-01T14:38:07.713508+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
     "total_records": 5476,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2026-12-31T16:05:24.290862+00:00",
-    "refresh_count": 234,
+    "last_refreshed_at": "2027-01-01T14:43:54.736407+00:00",
+    "refresh_count": 235,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -6888,11 +6888,16 @@
       "industry": "医疗/健康",
       "occupation": "前端开发工程师",
       "level": "mid",
-      "salary_min": 17784,
-      "salary_max": 33440,
-      "salary_unit": "月薪",
+      "salary_min": 120000,
+      "salary_max": 180000,
+      "salary_unit": "年薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "已折算为年薪口径",
+      "data_source": "https://www.job5156.com/salary/14030000_12010006",
+      "source_url": "https://www.job5156.com/salary/14030000_12010006",
+      "scraped_at": "2027-01-01T02:01:03.836872+00:00",
+      "salary_refreshed_at": "2027-01-01T02:01:16.666885+00:00"
     },
     {
       "city_tier": "tier1",
