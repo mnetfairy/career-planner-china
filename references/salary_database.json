@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "2.3.91",
-    "updated_at": "2027-01-01T14:38:07.713508+00:00",
+    "version": "2.3.92",
+    "updated_at": "2027-01-01T16:01:21.089970+00:00",
     "source": "综合整理：国家统计局2024年度数据、智联招聘2024年度薪酬报告、前程无忧2024薪酬指南、猎聘2024年度薪酬报告、BOSS直聘2024薪酬数据",
-    "total_records": 5476,
+    "total_records": 5477,
     "description": "中国各城市、各行业、各职业层级的薪资数据库，覆盖一线至三线城市，供职业规划参考使用",
     "last_scrape": "2026-05-04",
     "sources": [
@@ -43,8 +43,8 @@
         "scraped_at": "2026-05-04T04:00:56.457826"
       }
     ],
-    "last_refreshed_at": "2027-01-01T14:43:54.736407+00:00",
-    "refresh_count": 235,
+    "last_refreshed_at": "2027-01-01T16:07:04.807311+00:00",
+    "refresh_count": 236,
     "duplicates": [],
     "duplicate_count": 0,
     "last_validated": "2026-07-26T03:40:56+00:00",
@@ -17894,11 +17894,16 @@
       "industry": "制造业/供应链",
       "occupation": "产品经理",
       "level": "mid",
-      "salary_min": 16128,
-      "salary_max": 30976,
-      "salary_unit": "月薪",
+      "salary_min": 120000,
+      "salary_max": 180000,
+      "salary_unit": "年薪",
       "data_source_id": "s001",
-      "source_id": "s001"
+      "source_id": "s001",
+      "annual_note": "已折算为年薪口径",
+      "data_source": "https://www.job5156.com/salary/14030000_16010017",
+      "source_url": "https://www.job5156.com/salary/14030000_16010017",
+      "scraped_at": "2027-01-01T16:01:00.449451+00:00",
+      "salary_refreshed_at": "2027-01-01T16:01:21.082673+00:00"
     },
     {
       "city_tier": "tier1",
@@ -66504,6 +66509,20 @@
       "data_source": "https://m.nfxhlt.com/news/67024",
       "source_url": "https://m.nfxhlt.com/news/67024",
       "scraped_at": "2026-12-31T06:51:59.186589+00:00"
+    },
+    {
+      "city_tier": "tier1",
+      "city": "广州",
+      "industry": "制造业/供应链",
+      "occupation": "全栈开发工程师",
+      "level": "mid",
+      "salary_min": 13000,
+      "salary_max": 20000,
+      "salary_unit": "月薪",
+      "annual_note": "",
+      "data_source": "https://www.liepin.com/job/1982462703.shtml",
+      "source_url": "https://www.liepin.com/job/1982462703.shtml",
+      "scraped_at": "2027-01-01T16:00:52.976453+00:00"
     }
   ],
   "source_catalog": [
